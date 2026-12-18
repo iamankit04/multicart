@@ -154,6 +154,6 @@ Contributions, issues, and feature requests are welcome!
 
 <div align="center">
 
-*Built with ❤️ by Ankit Kumar Gupta*
+*Built with ❤️ by Ankit Kumar Gupta and Satyam Keshri*
 
 </div>
